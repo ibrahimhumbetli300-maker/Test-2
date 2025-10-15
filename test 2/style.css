@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+  background-color: #f8f8f8;
+  position:fixed;
+  z-index: 100;
+  width:100%;
+
+}
+.content {
+  display: flex;
+  padding: 15px;
+  justify-content: space-around;
+  align-items: center;
+}
+.logo {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #7c6fdc;
+}
+
+.nav-links li:first-child a {
+  color: #7c6fdc;
+  border-bottom: 2px solid #7c6fdc;
+  padding-bottom: 0.3rem;
+}
+
+.contact-btn {
+  background:#7c6fdc ;
+  color: white;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+main {
+  min-height: 900px;
+  background: url(https://preview.colorlib.com/theme/oneschool/images/hero_1.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position:relative;
+}
+main::before {
+  content: "";
+  background-color: #343a40;
+  inset: 0;
+  position: absolute;
+  opacity: 0.9;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1400px;
+  gap: 4rem;
+  align-items: center;
+  z-index: 1;
+}
+
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  max-width: 600px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  max-width: 550px;
+  color: #d4d4d4;
+}
+
+.admission-btn {
+  background: #6f5fd4 ;
+  color: white;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1rem;
+  align-self: flex-start;
+  letter-spacing: 1px;
+}
+
+.signup-card {
+  background: white;
+  padding: 3rem;
+  border-radius: 15px;
+  width: 420px;
+}
+
+.signup-card h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+.signup-btn {
+  background: #6f5fd4 ;
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
